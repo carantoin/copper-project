@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог — COPPER PRO</title>
+  <meta name="description" content="Каталог медного оборудования COPPER PRO: дистилляторы, аламбики, гидролаторы, медная посуда и аксессуары.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/png" href="images/figma/logo.png">
+</head>
+<body data-page="catalog">
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-top">
+      <div class="container">
+        <div id="breadcrumbs"></div>
+        <h1 class="page-title">Каталог</h1>
+      </div>
+    </section>
+
+    <section class="catalog">
+      <div class="container">
+        <div class="catalog-toolbar">
+          <div class="filter-pills" id="filter-pills"></div>
+          <form class="catalog-search" id="catalog-search" role="search">
+            <input type="search" name="search" id="search-input" placeholder="Поиск по каталогу" aria-label="Поиск по каталогу">
+            <button type="submit" aria-label="Найти">
+              <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
+            </button>
+          </form>
+        </div>
+
+        <div class="catalog-meta">
+          <span id="results-count">Загрузка…</span>
+          <label>Сортировка:
+            <select id="sort-select">
+              <option value="popular">По популярности</option>
+              <option value="price-asc">По цене (возрастание)</option>
+              <option value="price-desc">По цене (убывание)</option>
+              <option value="title">По названию</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="catalog-grid" id="catalog-grid"></div>
+        <div class="pagination" id="pagination"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <div class="toast-container" id="toast-container"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/pages/catalog.js"></script>
+</body>
+</html>

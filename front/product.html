@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Товар — COPPER PRO</title>
+  <meta name="description" content="Карточка товара COPPER PRO: описание, характеристики, отзывы и быстрый заказ.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/png" href="images/figma/logo.png">
+</head>
+<body data-page="product">
+  <div id="site-header"></div>
+
+  <main>
+    <section class="product-page">
+      <div class="container">
+        <div id="breadcrumbs"></div>
+
+        <div id="product-root" aria-live="polite">
+          <p class="muted">Загрузка товара…</p>
+        </div>
+
+        <!-- Отзывы -->
+        <section class="section--tight" id="reviews">
+          <div class="section-head section-head--row" style="align-items:center">
+            <h2 class="display-title">Отзывы</h2>
+            <button class="btn btn--sm" type="button" id="review-toggle">Оставить отзыв</button>
+          </div>
+          <form id="review-form" class="contact-form hidden" style="margin-bottom:28px;padding:26px;border:1px solid var(--line,#e6e6e6);border-radius:10px;display:flex;flex-direction:column;gap:16px;max-width:760px">
+            <div class="field"><label for="review-name">Ваше имя</label><input id="review-name" type="text" placeholder="Иван Иванов" required></div>
+            <div class="field"><label for="review-text">Отзыв</label><textarea id="review-text" rows="4" placeholder="Расскажите о покупке" required style="height:120px;padding:14px 16px;border:1px solid #dedede;border-radius:6px;resize:vertical"></textarea></div>
+            <div><button class="btn" type="submit">Отправить отзыв</button></div>
+          </form>
+          <div class="reviews-grid" id="product-reviews-grid"></div>
+        </section>
+
+        <!-- Похожие товары -->
+        <section class="section--tight">
+          <div class="section-head">
+            <h2 class="section-title">Вам также будет интересно…</h2>
+          </div>
+          <div class="products-grid" id="related-grid"></div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <div class="toast-container" id="toast-container"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/pages/product.js"></script>
+</body>
+</html>

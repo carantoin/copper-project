@@ -162,6 +162,23 @@ app.get('/api/faq', async (req, res) => {
 });
 
 // ===================================================
+// 5.1 GET /api/news — Получение новостей сайта
+// ===================================================
+app.get('/api/news', async (req, res) => {
+  try {
+    if (isPostgresConnected()) {
+      const result = await pool.query('SELECT * FROM news ORDER BY id ASC');
+      return res.json(result.rows);
+    }
+    return res.json(memoryStore.news);
+  } catch (error) {
+    console.error('Ошибка при получении новостей:', error.message);
+    // Таблица news может ещё не быть создана в существующей БД — отдаём встроенные данные
+    res.json(memoryStore.news || []);
+  }
+});
+
+// ===================================================
 // 6. POST /api/auth/register — Регистрация пользователя (с bcryptjs)
 // ===================================================
 app.post('/api/auth/register', async (req, res) => {

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Авторизация — COPPER PRO</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/png" href="images/figma/logo.png">
+</head>
+<body data-page="login">
+  <div id="site-header"></div>
+
+  <main>
+    <section class="auth-page">
+      <div class="container">
+        <div class="auth-card">
+          <h1>Авторизация</h1>
+          <p class="auth-sub">Войдите, чтобы управлять заказами, избранным и получать скидку 5%</p>
+          <form class="auth-form" id="login-form" novalidate>
+            <div class="field">
+              <label for="login-email">E-mail</label>
+              <input type="email" id="login-email" name="email" placeholder="name@example.com" required autocomplete="email">
+            </div>
+            <div class="field">
+              <label for="login-password">Пароль</label>
+              <input type="password" id="login-password" name="password" placeholder="••••••••" required minlength="6" autocomplete="current-password">
+            </div>
+            <a class="forgot" href="contacts.html">Забыли пароль?</a>
+            <button class="btn" type="submit">Войти</button>
+          </form>
+          <div class="auth-switch">Нет аккаунта? <a href="register.html">Регистрация</a></div>
+          <a class="auth-back" href="index.html">← Назад на главную</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <div class="toast-container" id="toast-container"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/pages/auth.js"></script>
+</body>
+</html>
