@@ -29,7 +29,7 @@
 
   // ------------------------------------------------------------ utilities
   const pad = (n) => String(n).padStart(2, '0');
-  const money = (value) => `${Math.round(Number(value) || 0).toString().replace(/\B(?=(\d{3})+(?!\d))/g, '\u00A0')}\u00A0грн`;
+  const money = (value) => `${Math.round(Number(value) || 0).toString().replace(/\B(?=(\d{3})+(?!\d))/g, '\u00A0')}\u00A0руб`;
   const escapeHtml = (str = '') => String(str).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const param = (name) => new URLSearchParams(window.location.search).get(name);
   const formatDate = (value) => {

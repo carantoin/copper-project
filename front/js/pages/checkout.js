@@ -93,8 +93,8 @@ document.addEventListener('DOMContentLoaded', () => {
           <h3><span class="step">2</span> Доставка</h3>
           <div class="option-list">
             <label class="option"><input type="radio" name="delivery" value="pickup" checked><span><span class="option-title">Самовывоз</span><span class="option-desc">Вы можете забрать заказ из нашего официального магазина по адресу Бажана 8-Б, Киев, 02132 Украина. Бесплатно.</span></span></label>
-            <label class="option"><input type="radio" name="delivery" value="nova_poshta"><span><span class="option-title">Новая почта</span><span class="option-desc">Доставка в любое отделение «Новой почты» по Украине: 1–2 рабочих дня. Бесплатно при заказе от 5 000 грн.</span></span></label>
-            <label class="option"><input type="radio" name="delivery" value="courier"><span><span class="option-title">Курьер «Новая почта»</span><span class="option-desc">Адресная доставка курьером до двери. Бесплатно при заказе от 5 000 грн.</span></span></label>
+            <label class="option"><input type="radio" name="delivery" value="nova_poshta"><span><span class="option-title">Новая почта</span><span class="option-desc">Доставка в любое отделение «Новой почты» по Украине: 1–2 рабочих дня. Бесплатно при заказе от 5 000 руб.</span></span></label>
+            <label class="option"><input type="radio" name="delivery" value="courier"><span><span class="option-title">Курьер «Новая почта»</span><span class="option-desc">Адресная доставка курьером до двери. Бесплатно при заказе от 5 000 руб.</span></span></label>
           </div>
         </div>
 
